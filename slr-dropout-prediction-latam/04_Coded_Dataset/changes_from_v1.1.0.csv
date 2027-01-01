@@ -1,0 +1,82 @@
+﻿Study ID,Variable,Value in the first submission,Value after revision
+ART3_SCP,Validation strategy,k-fold,Temporal
+ART11_SCP,Validation strategy,Not reported,Hold-out
+ART11_SCP,Class imbalance treatment,None reported,Undersampling
+ART11_SCP,Imbalance treatment detail,,NearMiss
+ART13_SCP,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC, PR-AUC, Other","Accuracy, Precision, Recall, F1, AUC-ROC, PR-AUC"
+ART23_SCP,Best-performing model,Decision tree,Random forest
+ART33_SCP,Metrics reported,"Accuracy, Precision, Recall, Specificity, Other","Accuracy, Precision, Recall"
+ART37_SCP,Metrics reported,"Accuracy, Specificity, Recall, Kappa","Accuracy, Precision, Recall, Specificity, F1, Kappa"
+ART39_SCP,Metrics reported,"Accuracy, Precision, Recall, F1",Accuracy
+ART64_SCP,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC, Specificity, Kappa, Other","Accuracy, Precision, Recall, F1, AUC-ROC, Kappa"
+ART64_SCP,Data availability,Public,Stated as not available
+ART87_SCP,Metrics reported,"Accuracy, Specificity, Recall, Other","Accuracy, Recall"
+ART87_SCP,Validation strategy,Not reported,Temporal
+ART93_SCP,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC",Accuracy
+ART94_SCP,Metrics reported,"Accuracy, AUC-ROC","Accuracy, AUC-ROC, PR-AUC"
+ART115_SCP,Class imbalance treatment,Cost-sensitive learning,None reported
+ART115_SCP,Code availability,No statement,Public
+ART143_SCP,Metrics reported,"Accuracy, Precision, Recall, F1",Accuracy
+ART143_SCP,Validation strategy,Not reported,Hold-out
+ART147_SCP,Metrics reported,"Accuracy, Precision, Recall, F1, Other","Accuracy, Precision, Recall, F1"
+ART147_SCP,Data availability,No statement,Stated as not available
+ART167_SCP,Metrics reported,"Accuracy, Precision, Recall, F1",Accuracy
+ART167_SCP,Class imbalance treatment,None reported,Combined
+ART167_SCP,Imbalance treatment detail,,SMOTE with edited nearest neighbors
+ART167_SCP,Data availability,Public,No statement
+ART168_SCP,Metrics reported,Accuracy,"Accuracy, Other"
+ART177_SCP,Data availability,Public,Public in part
+ART189_SCP,Metrics reported,"Accuracy, Specificity, F1, AUC-ROC, Other","Accuracy, Precision, Recall, Specificity, F1, AUC-ROC"
+ART190_SCP,Metrics reported,"Accuracy, Precision, Recall, F1",Accuracy
+ART197_SCP,Best-performing model,Logistic regression,Other
+ART197_SCP,Metrics reported,"Accuracy, Other","Recall, Other"
+ART204_SCP,Metrics reported,"Precision, Recall, Specificity, Other","Recall, Specificity, Other"
+ART205_SCP,Best-performing model,Random forest,Gradient boosting
+ART207_SCP,Metrics reported,"Precision, Recall, F1, AUC-ROC","Accuracy, Precision, Recall, F1, AUC-ROC"
+ART226_SCP,Metrics reported,"Accuracy, Precision","Accuracy, Precision, Recall, AUC-ROC"
+ART228_SCP,Metrics reported,"Accuracy, Precision, Recall, F1","Accuracy, Recall, Specificity, AUC-ROC"
+ART228_SCP,Code availability,No statement,Public
+ART257_IEEE,Metrics reported,"Accuracy, Precision, Recall, F1, Specificity","Accuracy, Precision, Recall, F1, AUC-ROC, Kappa"
+ART261_IEEE,Best-performing model,Ensemble / stacking,Gradient boosting
+ART261_IEEE,Metrics reported,"Accuracy, F1, Specificity","Accuracy, Precision, Recall, F1, AUC-ROC"
+ART264_IEEE,Metrics reported,Accuracy,"Accuracy, Precision, Recall, F1, AUC-ROC, Kappa, MCC"
+ART264_IEEE,Class imbalance treatment,None reported,Other
+ART264_IEEE,Imbalance treatment detail,,Cluster-based partition of the data
+ART270_IEEE,Metrics reported,"Accuracy, Precision, Recall, F1",Accuracy
+ART275_IEEE,Metrics reported,"Accuracy, Precision, Recall, Specificity",Accuracy
+ART276_ACM,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC","Precision, Recall, AUC-ROC, Other"
+ART314_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC, Kappa","Accuracy, Precision, Recall, AUC-ROC"
+ART322_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC","Accuracy, Recall, Specificity"
+ART323_WOS,Metrics reported,"Accuracy, Specificity, Recall, AUC-ROC","Accuracy, Precision, Recall, Specificity, AUC-ROC"
+ART330_WOS,Best-performing model,Neural networks / deep learning,Random forest
+ART330_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, Kappa","Accuracy, Precision, Recall, F1"
+ART332_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, Kappa","Accuracy, Precision, Recall, F1, AUC-ROC"
+ART336_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC","Accuracy, Precision, Recall, F1"
+ART345_WOS,Best-performing model,Random forest,Neural networks / deep learning
+ART348_WOS,Best-performing model,Not reported,Random forest
+ART349_WOS,Metrics reported,"Accuracy, Precision, Recall, F1","Accuracy, Precision, Recall"
+ART349_WOS,Class imbalance treatment,None reported,SMOTE / oversampling
+ART349_WOS,Imbalance treatment detail,,SMOTE
+ART352_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC, Specificity, Kappa","Accuracy, Precision, Recall, F1, Kappa"
+ART363_WOS,Best-performing model,Logistic regression,Gradient boosting
+ART363_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC, PR-AUC","Accuracy, F1"
+ART370_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC, PR-AUC","Accuracy, Precision, Recall, F1, AUC-ROC, PR-AUC, MCC"
+ART376_WOS,Best-performing model,Ensemble / stacking,Gradient boosting
+ART376_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC","Accuracy, Recall, Specificity, F1, AUC-ROC"
+ART380_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, Specificity","Accuracy, Recall, Specificity"
+ART380_WOS,Validation strategy,Not reported,Hold-out
+ART380_WOS,Class imbalance treatment,None reported,Other
+ART380_WOS,Imbalance treatment detail,,Adjustment of the decision threshold
+ART381_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, Specificity","Accuracy, Precision, Recall, F1, AUC-ROC, Other"
+ART381_WOS,Class imbalance treatment,None reported,SMOTE / oversampling
+ART381_WOS,Imbalance treatment detail,,SMOTE in two of three scenarios
+ART386_WOS,Metrics reported,"Accuracy, Specificity, Other",Other
+ART391_WOS,Best-performing model,Random forest,No single best model
+ART391_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC",F1
+ART391_WOS,Validation strategy,Hold-out and k-fold,Temporal
+ART396_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC","Accuracy, AUC-ROC, Other"
+ART396_WOS,Data availability,Stated as not available,No statement
+ART399_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC","Accuracy, Precision, Recall, F1, Other"
+ART409_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC, Other",Other
+ART412_WOS,Metrics reported,"Accuracy, Precision, Recall, F1, AUC-ROC","Accuracy, Recall, Specificity, AUC-ROC"
+ART412_WOS,Data availability,Stated as not available,Public source

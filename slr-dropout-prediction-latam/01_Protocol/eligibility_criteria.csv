@@ -1,0 +1,10 @@
+id,type,criterion
+I1,Inclusion,"Peer-reviewed journal article, full-length conference paper or peer-reviewed book chapter published between 1 January 2020 and 15 March 2026. Reviews, opinion papers, short abstracts, edited volumes as a whole and preprints are not eligible."
+I2,Inclusion,"Empirical study with an ML, data mining or statistical classification model whose prediction target is student dropout, attrition, withdrawal or retention (including dropout risk and dropout intention)."
+I3,Inclusion,"Explicit reporting of the algorithms, the features and quantitative performance metrics."
+I4,Inclusion,Undergraduate cohorts (degree programs) in higher education institutions.
+I5,Inclusion,Dataset originating from a higher education institution in a Latin American country.
+E1,Exclusion,Duplicate report of an included study (the most complete report was kept) or retracted publication.
+E2,Exclusion,"Outcome other than dropout: grades, course pass or fail, academic performance, curricular delay or on-time graduation, even when dropout was the stated motivation."
+E3,Exclusion,"Population other than undergraduate degree cohorts: postgraduate students, secondary-level or vocational courses and non-degree extension courses, even when dropout was predicted."
+E4,Exclusion,"Data from outside Latin America (including Spain and Portugal) or from global online course platforms, and Latin American data used only to validate externally a model built on data from another region."
